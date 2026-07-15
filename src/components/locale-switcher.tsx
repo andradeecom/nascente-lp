@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { locales, type Locale } from "@/i18n/config";
 
-const labels: Record<Locale, string> = { pt: "PT", es: "ES" };
+const labels: Record<Locale, string> = { pt: "PT", es: "ES", en: "EN" };
 
 export function LocaleSwitcher({ current }: { current: Locale }) {
   return (

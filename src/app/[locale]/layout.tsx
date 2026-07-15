@@ -1,8 +1,14 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getDictionary } from "@/i18n/get-dictionary";
-import { isLocale, locales } from "@/i18n/config";
+import { isLocale, locales, type Locale } from "@/i18n/config";
 import { literata, sourceSerif } from "../fonts";
+
+const OG_LOCALES: Record<Locale, string> = {
+  pt: "pt_BR",
+  es: "es_ES",
+  en: "en_US",
+};
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
@@ -21,7 +27,7 @@ export async function generateMetadata({
       title: dict.meta.title,
       description: dict.meta.description,
       type: "website",
-      locale: locale === "pt" ? "pt_BR" : "es_ES",
+      locale: OG_LOCALES[locale],
     },
   };
 }
