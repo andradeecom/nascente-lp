@@ -1,28 +1,36 @@
-import Link from "next/link";
+"use client";
+
+import { useRouter } from "next/navigation";
+import { Globe } from "lucide-react";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { locales, type Locale } from "@/i18n/config";
 
 const labels: Record<Locale, string> = { pt: "PT", es: "ES", en: "EN" };
 
 export function LocaleSwitcher({ current }: { current: Locale }) {
+  const router = useRouter();
+
   return (
-    <div className="flex items-center gap-1 rounded-[10px] border border-border-warm bg-muted p-1 text-[13px] font-semibold">
-      {locales.map((locale) => {
-        const active = locale === current;
-        return (
-          <Link
-            key={locale}
-            href={`/${locale}`}
-            aria-current={active ? "true" : undefined}
-            className={`rounded-[7px] px-2.5 py-1 transition-colors ${
-              active
-                ? "bg-white text-primary shadow-[0_1px_3px_rgba(20,20,20,0.08)]"
-                : "text-text-tertiary hover:text-text-secondary"
-            }`}
-          >
+    <Select
+      value={current}
+      onValueChange={(value) => router.push(`/${value}`)}
+      items={locales.map((locale) => ({ value: locale, label: labels[locale] }))}
+    >
+      <SelectTrigger
+        size="sm"
+        aria-label="Language"
+        className="gap-1.5 border-border-warm bg-muted font-semibold text-text-secondary"
+      >
+        <Globe className="size-4 text-text-tertiary" />
+        <SelectValue />
+      </SelectTrigger>
+      <SelectContent alignItemWithTrigger={false} className="min-w-24">
+        {locales.map((locale) => (
+          <SelectItem key={locale} value={locale} className="font-semibold">
             {labels[locale]}
-          </Link>
-        );
-      })}
-    </div>
+          </SelectItem>
+        ))}
+      </SelectContent>
+    </Select>
   );
 }

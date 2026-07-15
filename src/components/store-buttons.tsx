@@ -9,7 +9,8 @@ interface StoreButtonsProps {
 
 export function StoreButtons({ hero, variant = "dark", center = false }: StoreButtonsProps) {
   const isCream = variant === "cream";
-  const base = "flex h-14 items-center gap-3 rounded-[14px] px-[22px] transition-transform hover:-translate-y-0.5";
+  const base =
+    "flex h-14 items-center gap-3 rounded-[14px] px-[22px] transition-transform outline-none hover:-translate-y-0.5 focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:ring-offset-2 focus-visible:ring-offset-background";
   const surface = isCream ? "bg-cream" : "bg-foreground";
   const textColor = isCream ? "text-foreground" : "text-background";
   const smallOpacity = isCream ? "opacity-60" : "opacity-70";
