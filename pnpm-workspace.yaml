@@ -1,0 +1,5 @@
+# sharp is Next's optional native image-optimizer dependency. This landing page
+# is static/SSG (no runtime next/image optimization), so its build script is
+# not needed — declining it keeps installs clean and avoids the native compile.
+allowBuilds:
+  sharp: true

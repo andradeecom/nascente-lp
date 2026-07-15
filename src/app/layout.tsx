@@ -1,0 +1,8 @@
+import type { ReactNode } from "react";
+import "./globals.css";
+
+// The <html> element (with lang + font variables) is rendered in
+// [locale]/layout.tsx so it can depend on the resolved locale.
+export default function RootLayout({ children }: { children: ReactNode }) {
+  return children;
+}
