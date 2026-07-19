@@ -25,13 +25,14 @@ export function Hero({ dict }: { dict: Dictionary }) {
           <p className="mt-6 max-w-[498px] text-[18px] leading-[1.6] text-text-secondary sm:text-[19px]">
             {dict.hero.subtitle}
           </p>
-          <div className="mt-[34px]">
-            <StoreButtons hero={dict.hero} />
+          <div className="mt-[34px] justify-self-start">
+            <StoreButtons hero={dict.hero} center />
           </div>
-          <div className="mt-[26px] flex items-center gap-2.5">
+          {/* TODO: Implement rating when we have it */}
+          {/* <div className="mt-[26px] flex items-center gap-2.5">
             <span className="text-[16px] tracking-[1px] text-star">★★★★★</span>
             <span className="text-[14px] text-text-secondary">{dict.hero.rating}</span>
-          </div>
+          </div> */}
         </div>
 
         <div className="relative flex justify-center">
@@ -78,13 +79,13 @@ export function ReadingFeature({ dict }: { dict: Dictionary }) {
         {/* Add /public/images/phone-reader.png then pass src="/images/phone-reader.png" */}
         <PhoneFrame src="/images/phone-reader.png" alt={dict.reading.eyebrow} width={300} />
       </div>
-      <div>
+      <div className="text-center sm:text-left px-4">
         <p className="text-[12px] font-bold uppercase tracking-[2.4px] text-primary">{dict.reading.eyebrow}</p>
         <h3 className="mt-4 font-serif text-[30px] font-semibold leading-[1.12] tracking-[-0.5px] text-text-primary sm:text-[38px]">
           {dict.reading.title}
         </h3>
         <p className="mt-[18px] max-w-[460px] text-[18px] leading-[1.65] text-text-secondary">{dict.reading.body}</p>
-        <div className="mt-[26px] flex flex-wrap gap-2.5">
+        <div className="mt-[26px] flex flex-wrap gap-2.5 justify-center sm:justify-start">
           {dict.reading.tags.map((tag) => (
             <span
               key={tag}

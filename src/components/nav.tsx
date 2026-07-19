@@ -37,7 +37,7 @@ export function Nav({ dict, locale }: { dict: Dictionary; locale: Locale }) {
           <Button
             render={<a href="#baixar" />}
             nativeButton={false}
-            className="h-[42px] rounded-[11px] bg-primary px-[22px] text-[15px] font-semibold shadow-[0_6px_16px_-6px_rgba(74,108,79,0.6)] hover:bg-primary-hover"
+            className="hidden sm:flex h-[42px] rounded-[11px] bg-primary px-[22px] text-[15px] font-semibold shadow-[0_6px_16px_-6px_rgba(74,108,79,0.6)] hover:bg-primary-hover"
           >
             <span className="text-primary-foreground">{dict.nav.download}</span>
           </Button>
