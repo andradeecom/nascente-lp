@@ -46,8 +46,7 @@ export function Hero({ dict }: { dict: Dictionary }) {
             }}
           />
           <div className="ns-float relative z-2">
-            {/* Add /public/images/phone-home.png then pass src="/images/phone-home.png" */}
-            <PhoneFrame src="/images/phone-home.png" alt="Home" priority />
+            <PhoneFrame src="/images/phone-home.webp" alt="Home" priority />
           </div>
         </div>
       </div>
@@ -76,8 +75,7 @@ export function ReadingFeature({ dict }: { dict: Dictionary }) {
           background: "radial-gradient(120% 100% at 30% 20%, #F4F1EA, #ECE9E1)"
         }}
       >
-        {/* Add /public/images/phone-reader.png then pass src="/images/phone-reader.png" */}
-        <PhoneFrame src="/images/phone-reader.png" alt={dict.reading.eyebrow} width={300} />
+        <PhoneFrame src="/images/phone-reader.webp" alt={dict.reading.eyebrow} width={300} />
       </div>
       <div className="text-center sm:text-left px-4">
         <p className="text-[12px] font-bold uppercase tracking-[2.4px] text-primary">{dict.reading.eyebrow}</p>

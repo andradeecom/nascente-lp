@@ -10,7 +10,7 @@ interface PhoneFrameProps {
 
 /**
  * iPhone-style frame that holds an app screenshot.
- * Drop a PNG at the given /public path (e.g. /images/phone-home.png,
+ * Drop a WebP at the given /public path (e.g. /images/phone-home.webp,
  * ideally ~1080x2220 / 9:19.5) and it renders inside the bezel.
  * Until then it shows a labelled placeholder slot.
  */
@@ -32,6 +32,7 @@ export function PhoneFrame({ src, alt, width = 330, priority }: PhoneFrameProps)
           sizes={`${width}px`}
           className="object-cover"
           priority={priority}
+          unoptimized
         />
       ) : (
         <div className="flex h-full w-full flex-col items-center justify-center gap-3 bg-gradient-to-b from-muted to-accent-tint px-6 text-center">
