@@ -28,7 +28,7 @@ export default async function LandingPage({ params }: PageProps<"/[locale]">) {
       <Themes dict={dict} />
       <Faq dict={dict.faq} />
       <ClosingCta dict={dict} />
-      <Footer dict={dict} />
+      <Footer dict={dict} locale={locale} />
     </main>
   );
 }

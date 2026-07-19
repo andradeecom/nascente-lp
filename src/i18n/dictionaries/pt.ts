@@ -127,8 +127,7 @@ const pt: Dictionary = {
     supportTitle: "Suporte",
     support: [
       { label: "Perguntas frequentes", href: "#perguntas" },
-      { label: "Contato", href: "mailto:info@nascente.app" },
-      { label: "Status", href: "#" }
+      { label: "Contato", href: "mailto:info@nascente.app" }
     ],
     legalTitle: "Legal",
     legal: [
@@ -136,6 +135,166 @@ const pt: Dictionary = {
       { label: "Termos de uso", href: "#" }
     ],
     copyright: "© 2026 Nascente · Feito com cuidado para leitores."
+  },
+  legal: {
+    backHome: "Voltar ao Nascente",
+    updated: "Última atualização: 19 de julho de 2026",
+    privacy: {
+      title: "Política de Privacidade",
+      intro:
+        "O Nascente foi feito para funcionar totalmente offline, sem precisar de conta. Esta página explica o que acontece nas partes do app que usam a internet: entrar na conta, sincronizar seus dados de estudo, os recursos de IA e as assinaturas.",
+      sections: [
+        {
+          heading: "Leitura sem conta",
+          body: [
+            "Você pode ler a Bíblia no Nascente sem nunca criar uma conta. As traduções embarcadas ficam no seu aparelho, e seu progresso de leitura e sequência de dias são salvos localmente — nada é enviado a lugar nenhum.",
+            "Uma conta só é necessária para sincronizar seus dados entre aparelhos ou para assinar o Nascente Pro."
+          ]
+        },
+        {
+          heading: "Informações que coletamos",
+          body: [
+            "Informações da conta: se você entra na sua conta, coletamos seu e-mail e informações básicas de perfil do método escolhido — e-mail e senha, Google Sign-In ou Apple Sign-In — por meio do nosso provedor de autenticação, o Supabase.",
+            "Conteúdo sincronizado: se você está com a conta ativa, seus destaques, notas, marcadores, planos de leitura e progresso são armazenados nos servidores do Supabase para sincronizar entre os seus aparelhos. Esse conteúdo é vinculado à sua conta e não é visível para outros usuários.",
+            "Dados enviados para a IA: quando você usa um recurso de IA (Explicar, resumo de capítulo, devocional, oração sugerida ou o gerador de planos com IA), o trecho bíblico correspondente e, no caso do gerador de planos, o tema que você digitou são enviados ao nosso provedor de IA para gerar a resposta. Não enviamos seus destaques, notas ou dados da conta ao provedor de IA.",
+            "Status da assinatura: seu nível (Pro ou gratuito) é armazenado no nosso banco de dados e mantido sincronizado com o nosso parceiro de cobrança, a RevenueCat, para que sua compra seja reconhecida em todos os seus aparelhos."
+          ]
+        },
+        {
+          heading: "Como usamos suas informações",
+          body: [
+            "Para oferecer o serviço que você está usando: autenticar sua conta, sincronizar seus dados de estudo entre aparelhos, gerar conteúdo de estudo com IA e reconhecer sua assinatura Pro.",
+            "Não vendemos seus dados, e não usamos rastreadores de publicidade nem SDKs de análise de terceiros no Nascente."
+          ]
+        },
+        {
+          heading: "Terceiros com quem trabalhamos",
+          body: [
+            "Supabase — hospeda nosso banco de dados e cuida da autenticação (e-mail/senha, Google Sign-In, Apple Sign-In) e da sincronização dos seus destaques, notas, marcadores e planos de leitura.",
+            "Google (API Gemini) — processa o texto bíblico (e, no gerador de planos com IA, o tema que você digitou) necessário para gerar o conteúdo de estudo com IA. Não enviamos a ele seus destaques, notas ou identidade.",
+            "RevenueCat — gerencia o status da assinatura e vincula sua compra à sua conta.",
+            "Apple App Store / Google Play — processam o pagamento da sua assinatura diretamente. O Nascente nunca recebe nem armazena os dados do seu cartão de pagamento."
+          ]
+        },
+        {
+          heading: "Retenção de dados",
+          body: [
+            "Destaques, notas e marcadores excluídos ficam guardados por até 90 dias (para permitir que a exclusão sincronize em todos os seus aparelhos) antes de serem removidos permanentemente.",
+            "Planos de leitura privados gerados por IA que forem removidos, concluídos ou ficarem inativos por 30 dias são excluídos permanentemente por um processo automático. Planos que você está usando ativamente nunca são excluídos dessa forma.",
+            "Se você excluir sua conta, seus destaques, notas, marcadores, planos de leitura e progresso sincronizados são apagados dos nossos servidores. Conteúdo já baixado em um aparelho onde você não está com a conta ativa, ou que nunca foi sincronizado, não é afetado por isso."
+          ]
+        },
+        {
+          heading: "Seus direitos",
+          body: [
+            "Você pode solicitar acesso, correção ou exclusão dos dados da sua conta a qualquer momento, escrevendo para nós. Excluir sua conta remove seus dados sincronizados conforme descrito acima.",
+            "Como a leitura em si não exige conta, você também pode simplesmente parar de entrar na sua conta — seus dados no aparelho continuam locais e nada mais é sincronizado."
+          ]
+        },
+        {
+          heading: "Crianças",
+          body: [
+            "O Nascente não é direcionado a crianças menores de 13 anos, e não coletamos intencionalmente informações de conta pertencentes a elas."
+          ]
+        },
+        {
+          heading: "Alterações nesta política",
+          body: [
+            "Se fizermos mudanças relevantes nesta política, atualizaremos a data abaixo e, quando apropriado, avisaremos você no app."
+          ]
+        },
+        {
+          heading: "Contato",
+          body: ["Dúvidas sobre esta política? Escreva para info@nascente.app."]
+        }
+      ]
+    },
+    terms: {
+      title: "Termos de Uso",
+      intro:
+        "Estes termos regem o uso do Nascente. Leia-os junto com nossa Política de Privacidade, que explica quais dados coletamos e por quê.",
+      sections: [
+        {
+          heading: "Aceitação destes termos",
+          body: [
+            "Ao baixar ou usar o Nascente, você concorda com estes termos. Se não concordar, por favor não use o app."
+          ]
+        },
+        {
+          heading: "O serviço",
+          body: [
+            "A leitura da Bíblia, a busca e a navegação básica são gratuitas, ilimitadas e disponíveis offline assim que uma tradução é baixada — isso nunca vai mudar nem exigir assinatura.",
+            "O Nascente Pro é uma assinatura paga que libera a camada de estudo e organização: destaques, notas, marcadores, planos de leitura, a biblioteca completa de traduções, a sincronização desses dados entre aparelhos e as ferramentas de estudo com IA."
+          ]
+        },
+        {
+          heading: "Contas",
+          body: [
+            "Uma conta é opcional para leitura, e obrigatória para sincronizar seus dados entre aparelhos ou assinar o Pro. Você pode entrar com e-mail e senha, Google Sign-In ou Apple Sign-In.",
+            "Você é responsável por manter as credenciais da sua conta em segurança."
+          ]
+        },
+        {
+          heading: "Assinaturas e cobrança",
+          body: [
+            "O Nascente Pro é oferecido como assinatura mensal ou anual com renovação automática. O pagamento é processado pela Apple App Store ou pelo Google Play, dependendo de onde você assinou — o Nascente não processa nem armazena dados de pagamento diretamente.",
+            "As assinaturas renovam automaticamente, a menos que sejam canceladas com pelo menos 24 horas de antecedência do fim do período atual. Gerencie ou cancele sua assinatura nas configurações da sua conta Apple ID ou Google Play, não no app.",
+            "Reembolsos são tratados de acordo com as políticas da Apple e do Google, e não diretamente pelo Nascente."
+          ]
+        },
+        {
+          heading: "Recursos de IA e limites de uso",
+          body: [
+            'As ferramentas de estudo com IA (Explicar, resumos de capítulo, devocionais, orações sugeridas e o gerador de planos de leitura com IA) estão disponíveis para assinantes Pro e são limitadas para evitar abuso: atualmente até 100 explicações, 50 perguntas de aprofundamento ("ir mais fundo") e 10 planos de leitura gerados por IA a cada ciclo de 30 dias da assinatura, além de um limite geral de uso. Esses limites podem ser ajustados ao longo do tempo.',
+            "O conteúdo gerado por IA (explicações, resumos, devocionais e planos de leitura gerados) é produzido por um modelo de linguagem automatizado. Ele é oferecido para apoiar o estudo e a reflexão pessoal, e não substitui orientação pastoral, aconselhamento profissional ou autoridade teológica. Use sempre o seu próprio discernimento e consulte fontes ou líderes de confiança em questões de doutrina ou orientação pessoal.",
+            "Planos de leitura privados gerados por IA que ficarem sem uso — removidos, concluídos ou inativos — por 30 dias são excluídos automática e permanentemente. Planos que você está usando ativamente não são afetados."
+          ]
+        },
+        {
+          heading: "Uso aceitável",
+          body: [
+            "Não use o Nascente para tentar interromper o serviço, acessar dados de outros usuários ou usar indevidamente os recursos de IA para gerar conteúdo sem relação com o estudo bíblico."
+          ]
+        },
+        {
+          heading: "Conteúdo e traduções",
+          body: [
+            "O Nascente inclui traduções da Bíblia que são de domínio público ou disponibilizadas sob licenças abertas (como Creative Commons). A atribuição das traduções de licença aberta é apresentada na tela de Créditos do app.",
+            "O design do app, a marca e o software do Nascente são propriedade do Nascente e não podem ser copiados ou redistribuídos sem autorização."
+          ]
+        },
+        {
+          heading: "Isenções de responsabilidade",
+          body: [
+            'O Nascente é fornecido "como está", sem garantias de qualquer tipo. Trabalhamos para manter o app confiável e seus dados seguros, mas não garantimos um serviço ininterrupto ou livre de erros.',
+            "Na máxima extensão permitida por lei, o Nascente não é responsável por danos indiretos, incidentais ou consequenciais decorrentes do uso do app."
+          ]
+        },
+        {
+          heading: "Encerramento",
+          body: [
+            "Você pode parar de usar o Nascente e excluir sua conta a qualquer momento. Podemos suspender ou encerrar o acesso de contas que violem estes termos."
+          ]
+        },
+        {
+          heading: "Lei aplicável",
+          body: [
+            'O Nascente é operado por Laila Rejane dos Reis Flausino, profissional autônomo ("autónomo") com sede na Espanha. Estes termos são regidos pela lei espanhola, sem considerar suas regras de conflito de leis, e qualquer disputa será submetida aos tribunais da Espanha, exceto quando a legislação de proteção ao consumidor obrigatória garantir a você o direito de acionar os tribunais do seu próprio país de residência.',
+            "Se você é consumidor na UE/EEE ou no Reino Unido, nada nestes termos retira as proteções às quais você tem direito segundo as leis obrigatórias de proteção ao consumidor do país onde você reside."
+          ]
+        },
+        {
+          heading: "Alterações nestes termos",
+          body: [
+            "Se fizermos mudanças relevantes nestes termos, atualizaremos a data abaixo e, quando apropriado, avisaremos você no app."
+          ]
+        },
+        {
+          heading: "Contato",
+          body: ["Dúvidas sobre estes termos? Escreva para info@nascente.app."]
+        }
+      ]
+    }
   }
 };
 

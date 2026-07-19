@@ -81,4 +81,21 @@ export interface Dictionary {
     legal: FooterLink[];
     copyright: string;
   };
+  legal: {
+    backHome: string;
+    updated: string;
+    privacy: LegalPage;
+    terms: LegalPage;
+  };
+}
+
+export interface LegalSection {
+  heading: string;
+  body: string[];
+}
+
+export interface LegalPage {
+  title: string;
+  intro: string;
+  sections: LegalSection[];
 }

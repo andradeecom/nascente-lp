@@ -39,7 +39,11 @@ export default async function LocaleLayout({
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
   return (
-    <html lang={locale} className={`${literata.variable} ${sourceSerif.variable}`}>
+    <html
+      lang={locale}
+      data-scroll-behavior="smooth"
+      className={`${literata.variable} ${sourceSerif.variable}`}
+    >
       <body>{children}</body>
     </html>
   );

@@ -2,6 +2,7 @@ import { StoreButtons } from "./store-buttons";
 import { PhoneFrame } from "./phone-frame";
 import { FeatureGlyph, InstagramGlyph, XGlyph } from "./icons";
 import { Wordmark } from "./logo";
+import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/types";
 
 const RAYS_MASK = "radial-gradient(circle, transparent 118px, #000 150px, transparent 230px)";
@@ -215,12 +216,16 @@ export function ClosingCta({ dict }: { dict: Dictionary }) {
   );
 }
 
-export function Footer({ dict }: { dict: Dictionary }) {
+export function Footer({ dict, locale }: { dict: Dictionary; locale: Locale }) {
   const f = dict.footer;
+  const legalLinks = [
+    { label: f.legal[0].label, href: `/${locale}/privacy` },
+    { label: f.legal[1].label, href: `/${locale}/terms` }
+  ];
   const columns = [
     { title: f.productTitle, links: f.product },
     { title: f.supportTitle, links: f.support },
-    { title: f.legalTitle, links: f.legal }
+    { title: f.legalTitle, links: legalLinks }
   ];
 
   return (
