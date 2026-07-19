@@ -95,7 +95,7 @@ const es: Dictionary = {
       },
       {
         q: "¿Qué traducciones están disponibles?",
-        a: "Gratis: la Nueva Biblia Viva (Open, en español y portugués) y la American Standard Version (inglés). Pro desbloquea las clásicas — Reina-Valera 1909 y Sagradas Escrituras 1569, Almeida 1911 y Bíblia Livre, y la KJV y la World English Bible. Todas incluidas y totalmente sin conexión."
+        a: "Gratis: la Nueva Biblia Viva (Open, en español y portugués) y la World English Bible (inglés). Pro desbloquea las clásicas — Reina-Valera 1909 y Sagradas Escrituras 1569, Almeida 1911 y Bíblia Livre, y la KJV y la American Standard Version. Todas incluidas y totalmente sin conexión."
       },
       {
         q: "¿Mis subrayados quedan guardados?",

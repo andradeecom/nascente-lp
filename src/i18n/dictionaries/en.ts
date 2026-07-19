@@ -94,7 +94,7 @@ const en: Dictionary = {
       },
       {
         q: "Which translations are available?",
-        a: "Free: the Open New Living Bible (Portuguese and Spanish) and the American Standard Version (English). Pro unlocks the classics — Almeida 1911 and Bíblia Livre, Reina-Valera 1909 and Sagradas Escrituras 1569, and the KJV and World English Bible. All bundled and fully offline."
+        a: "Free: the Open New Living Bible (Portuguese and Spanish) and the World English Bible (English). Pro unlocks the classics — Almeida 1911 and Bíblia Livre, Reina-Valera 1909 and Sagradas Escrituras 1569, and the KJV and American Standard Version. All bundled and fully offline."
       },
       {
         q: "Are my highlights saved?",

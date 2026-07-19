@@ -94,7 +94,7 @@ const pt: Dictionary = {
       },
       {
         q: "Quais traduções estão disponíveis?",
-        a: "Grátis: a Nova Bíblia Viva (Open, em português e espanhol) e a American Standard Version (inglês). O Pro libera as clássicas — Almeida 1911 e Bíblia Livre, Reina-Valera 1909 e Sagradas Escrituras 1569, e a KJV e a World English Bible. Todas embarcadas e totalmente offline."
+        a: "Grátis: a Nova Bíblia Viva (Open, em português e espanhol) e a World English Bible (inglês). O Pro libera as clássicas — Almeida 1911 e Bíblia Livre, Reina-Valera 1909 e Sagradas Escrituras 1569, e a KJV e a American Standard Version. Todas embarcadas e totalmente offline."
       },
       {
         q: "Meus destaques ficam salvos?",
