@@ -45,7 +45,7 @@ const pt: Dictionary = {
     {
       icon: "book",
       title: "Várias traduções",
-      body: "Leia de graça em português, espanhol e inglês, com clássicas como Almeida e Reina-Valera no Pro. Troque com um único toque."
+      body: "Leia de graça em português, espanhol e inglês, com a Bíblia Livre e a Reina-Valera 1909 — e clássicas como Almeida no Pro. Troque com um único toque."
     },
     {
       icon: "highlight",
@@ -94,7 +94,7 @@ const pt: Dictionary = {
       },
       {
         q: "Quais traduções estão disponíveis?",
-        a: "Grátis: a Nova Bíblia Viva (Open, em português e espanhol) e a World English Bible (inglês). O Pro libera as clássicas — Almeida 1911 e Bíblia Livre, Reina-Valera 1909 e Sagradas Escrituras 1569, e a KJV e a American Standard Version. Todas embarcadas e totalmente offline."
+        a: "Grátis: a Bíblia Livre (português), a Reina-Valera 1909 (espanhol) e a World English Bible (inglês). O Pro libera as demais — Almeida 1911 e Nova Bíblia Viva, Nueva Biblia Viva e Sagradas Escrituras 1569, e a KJV e a American Standard Version. Todas embarcadas e totalmente offline."
       },
       {
         q: "Meus destaques ficam salvos?",

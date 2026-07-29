@@ -45,7 +45,7 @@ const en: Dictionary = {
     {
       icon: "book",
       title: "Many translations",
-      body: "Read free in English, Portuguese, and Spanish, with classics like KJV, Almeida, and Reina-Valera in Pro. Switch with a single tap."
+      body: "Read free in English, Portuguese, and Spanish, with Bíblia Livre and Reina-Valera 1909 — plus classics like KJV and Almeida in Pro. Switch with a single tap."
     },
     {
       icon: "highlight",
@@ -94,7 +94,7 @@ const en: Dictionary = {
       },
       {
         q: "Which translations are available?",
-        a: "Free: the Open New Living Bible (Portuguese and Spanish) and the World English Bible (English). Pro unlocks the classics — Almeida 1911 and Bíblia Livre, Reina-Valera 1909 and Sagradas Escrituras 1569, and the KJV and American Standard Version. All bundled and fully offline."
+        a: "Free: Bíblia Livre (Portuguese), Reina-Valera 1909 (Spanish), and the World English Bible (English). Pro unlocks the rest — Almeida 1911 and the Open Nova/Nueva Biblia Viva, Sagradas Escrituras 1569, and the KJV and American Standard Version. All bundled and fully offline."
       },
       {
         q: "Are my highlights saved?",
