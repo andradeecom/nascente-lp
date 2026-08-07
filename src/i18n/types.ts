@@ -11,6 +11,17 @@ export interface FooterLink {
   href: string;
 }
 
+/**
+ * Legal pages are keyed, not positional. Each key maps to a real route under
+ * `/[locale]/`, and the dictionaries supply only the label — the href is built
+ * in `Footer` from the key, so a label can never drift onto the wrong page.
+ * Adding a legal route means adding a key here, which then fails typecheck in
+ * every dictionary until each one supplies a translated label.
+ */
+export type LegalPageKey = "privacy" | "terms" | "deletion";
+
+export type LegalLinkLabels = Record<LegalPageKey, string>;
+
 export interface Dictionary {
   meta: {
     title: string;
@@ -78,7 +89,7 @@ export interface Dictionary {
     supportTitle: string;
     support: FooterLink[];
     legalTitle: string;
-    legal: FooterLink[];
+    legal: LegalLinkLabels;
     copyright: string;
   };
   legal: {

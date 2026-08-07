@@ -131,11 +131,11 @@ const es: Dictionary = {
       { label: "Contacto", href: "mailto:info@nascente.app" }
     ],
     legalTitle: "Legal",
-    legal: [
-      { label: "Privacidad", href: "#" },
-      { label: "Términos de uso", href: "#" },
-      { label: "Eliminar cuenta", href: "#" }
-    ],
+    legal: {
+      privacy: "Privacidad",
+      terms: "Términos de uso",
+      deletion: "Eliminar cuenta"
+    },
     copyright: "© 2026 Nascente · Hecho con cuidado para lectores."
   },
   legal: {
