@@ -132,7 +132,8 @@ const en: Dictionary = {
     legalTitle: "Legal",
     legal: [
       { label: "Privacy", href: "#" },
-      { label: "Terms of use", href: "#" }
+      { label: "Terms of use", href: "#" },
+      { label: "Delete account", href: "#" }
     ],
     copyright: "© 2026 Nascente · Made with care for readers."
   },
@@ -187,7 +188,8 @@ const en: Dictionary = {
         {
           heading: "Your rights",
           body: [
-            "You can request access to, correction of, or deletion of your account data at any time by writing to us. Deleting your account removes your synced data as described above.",
+            "You can delete your account and all data associated with it directly in the app, at any time, under Settings → Profile → Delete Account. Deletion is immediate and permanent, and removes your synced data as described above.",
+            "If you no longer have the app installed, or want to request access to or correction of your data, write to support@nascente.app. The full steps, what is deleted, and retention periods are described on the account deletion page: nascente.app/en/delete-account.",
             "Because reading itself doesn't require an account, you can also simply stop signing in — your on-device data stays local and nothing further is synced."
           ]
         },
@@ -292,6 +294,63 @@ const en: Dictionary = {
         {
           heading: "Contact",
           body: ["Questions about these terms? Write to info@nascente.app."]
+        }
+      ]
+    },
+    deletion: {
+      title: "Delete your account and data",
+      intro:
+        "Nascente, developed by Andradee Apps, lets you delete your account and all data associated with it directly in the app, at any time. This page explains how to do that, what gets deleted, and what to do if you no longer have the app installed.",
+      sections: [
+        {
+          heading: "How to delete your account in the app",
+          body: [
+            "1. Open Nascente on your device.",
+            "2. Tap the Settings tab.",
+            "3. Tap Profile.",
+            "4. Tap Delete Account.",
+            "5. Read the confirmation notice and tap Delete permanently.",
+            "Deletion is immediate and permanent. It cannot be undone, and there is no waiting period during which the account can be recovered."
+          ]
+        },
+        {
+          heading: "If you no longer have the app installed",
+          body: [
+            "If you have uninstalled Nascente, lost access to your device, or cannot sign in, write to support@nascente.app from the email address associated with your account and request deletion.",
+            "We respond within 7 days and complete the deletion within 30 days of confirming that the request came from the account holder."
+          ]
+        },
+        {
+          heading: "Data that is deleted",
+          body: [
+            "Your account and profile information: email address, name, and profile photo.",
+            "All of your synced study content: highlights, notes, and bookmarks.",
+            "Your reading plans: enrollments, progress, completed days, and any AI-generated plans you own.",
+            "Your subscription status and AI feature usage counters.",
+            "This data is removed from our servers immediately, at the moment you confirm the deletion."
+          ]
+        },
+        {
+          heading: "Data that is retained",
+          body: [
+            "Backups: our encrypted database backups are retained for up to 7 days before being automatically overwritten. During that window your data may exist only in those backups, from which it is not restored for use.",
+            "Your reading progress and streak stored locally on your device are not tied to your account and keep working without one, so they are not erased by account deletion. To remove them, uninstall the app.",
+            "Billing records: if you subscribed to Nascente Pro, Apple, Google, and our billing partner RevenueCat retain transaction records for the period required by tax and accounting law. Those records are held by them, not by us, and subscriptions are cancelled in your Apple ID or Google Play account.",
+            "Technical logs that do not identify you personally, used for security and diagnostics, may be retained for up to 30 days."
+          ]
+        },
+        {
+          heading: "Cancel your subscription before deleting",
+          body: [
+            "Deleting your Nascente account does not automatically cancel an active Nascente Pro subscription, because billing is handled by the store you subscribed through.",
+            "If you have an active subscription, cancel it first in your Apple ID or Google Play account settings, then delete your account."
+          ]
+        },
+        {
+          heading: "Contact",
+          body: [
+            "Questions about account or data deletion? Write to support@nascente.app."
+          ]
         }
       ]
     }

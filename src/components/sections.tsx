@@ -219,7 +219,8 @@ export function Footer({ dict, locale }: { dict: Dictionary; locale: Locale }) {
   const f = dict.footer;
   const legalLinks = [
     { label: f.legal[0].label, href: `/${locale}/privacy` },
-    { label: f.legal[1].label, href: `/${locale}/terms` }
+    { label: f.legal[1].label, href: `/${locale}/terms` },
+    { label: f.legal[2].label, href: `/${locale}/delete-account` }
   ];
   const columns = [
     { title: f.productTitle, links: f.product },

@@ -133,7 +133,8 @@ const es: Dictionary = {
     legalTitle: "Legal",
     legal: [
       { label: "Privacidad", href: "#" },
-      { label: "Términos de uso", href: "#" }
+      { label: "Términos de uso", href: "#" },
+      { label: "Eliminar cuenta", href: "#" }
     ],
     copyright: "© 2026 Nascente · Hecho con cuidado para lectores."
   },
@@ -188,7 +189,8 @@ const es: Dictionary = {
         {
           heading: "Tus derechos",
           body: [
-            "Puedes solicitar acceso, corrección o eliminación de los datos de tu cuenta en cualquier momento escribiéndonos. Eliminar tu cuenta borra tus datos sincronizados como se describe arriba.",
+            "Puedes eliminar tu cuenta y todos los datos asociados a ella directamente desde la app, en cualquier momento, en Ajustes → Perfil → Eliminar cuenta. La eliminación es inmediata y permanente, y borra tus datos sincronizados como se describe arriba.",
+            "Si ya no tienes la app instalada, o quieres solicitar acceso o corrección de tus datos, escríbenos a support@nascente.app. Los pasos completos, qué se elimina y los plazos de conservación están descritos en la página de eliminación de cuenta: nascente.app/es/delete-account.",
             "Como la lectura en sí no requiere cuenta, también puedes simplemente dejar de iniciar sesión — tus datos en el dispositivo siguen siendo locales y nada más se sincroniza."
           ]
         },
@@ -293,6 +295,63 @@ const es: Dictionary = {
         {
           heading: "Contacto",
           body: ["¿Dudas sobre estos términos? Escríbenos a info@nascente.app."]
+        }
+      ]
+    },
+    deletion: {
+      title: "Eliminar tu cuenta y tus datos",
+      intro:
+        "Nascente, desarrollado por Andradee Apps, te permite eliminar tu cuenta y todos los datos asociados a ella directamente desde la aplicación, en cualquier momento. Esta página explica cómo hacerlo, qué se elimina y qué hacer si ya no tienes la app instalada.",
+      sections: [
+        {
+          heading: "Cómo eliminar tu cuenta desde la app",
+          body: [
+            "1. Abre Nascente en tu dispositivo.",
+            "2. Toca la pestaña Ajustes.",
+            "3. Toca Perfil.",
+            "4. Toca Eliminar cuenta.",
+            "5. Lee el aviso de confirmación y toca Eliminar definitivamente.",
+            "La eliminación es inmediata y permanente. No se puede deshacer y no hay ningún periodo de espera para recuperar la cuenta."
+          ]
+        },
+        {
+          heading: "Si ya no tienes la app instalada",
+          body: [
+            "Si desinstalaste Nascente, perdiste el acceso a tu dispositivo o no puedes iniciar sesión, escríbenos a support@nascente.app desde la misma dirección de correo asociada a tu cuenta y solicita la eliminación.",
+            "Respondemos en un plazo de 7 días y completamos la eliminación en un plazo de 30 días tras confirmar que la solicitud proviene de la persona titular de la cuenta."
+          ]
+        },
+        {
+          heading: "Datos que se eliminan",
+          body: [
+            "Tu cuenta y la información de perfil: correo electrónico, nombre y foto de perfil.",
+            "Todo tu contenido de estudio sincronizado: destacados, notas y marcadores.",
+            "Tus planes de lectura: inscripciones, progreso, días completados y cualquier plan generado con IA que te pertenezca.",
+            "Tu estado de suscripción y los contadores de uso de las funciones de IA.",
+            "Estos datos se eliminan de nuestros servidores de forma inmediata, en el momento en que confirmas la eliminación."
+          ]
+        },
+        {
+          heading: "Datos que permanecen",
+          body: [
+            "Copias de seguridad: nuestras copias de seguridad cifradas de la base de datos se conservan hasta 7 días antes de sobrescribirse automáticamente. Durante ese periodo, tus datos pueden existir únicamente en esas copias, desde las cuales no se restauran para su uso.",
+            "Tu progreso de lectura y tu racha guardados localmente en el dispositivo no están vinculados a tu cuenta y siguen funcionando sin ella, por lo que no se borran al eliminar la cuenta. Para eliminarlos, desinstala la aplicación.",
+            "Registros de facturación: si te suscribiste a Nascente Pro, Apple, Google y nuestro socio de facturación RevenueCat conservan los registros de la transacción durante el plazo exigido por la legislación fiscal y contable. Esos registros están en su poder, no en el nuestro, y la cancelación de la suscripción se realiza en tu cuenta de Apple ID o Google Play.",
+            "Los registros técnicos sin identificación personal, utilizados para seguridad y diagnóstico, pueden conservarse hasta 30 días."
+          ]
+        },
+        {
+          heading: "Cancela la suscripción antes de eliminar",
+          body: [
+            "Eliminar tu cuenta de Nascente no cancela automáticamente una suscripción activa a Nascente Pro, porque la facturación la gestiona la tienda donde te suscribiste.",
+            "Si tienes una suscripción activa, cancélala primero en los ajustes de tu cuenta de Apple ID o Google Play y elimina la cuenta después."
+          ]
+        },
+        {
+          heading: "Contacto",
+          body: [
+            "¿Dudas sobre la eliminación de tu cuenta o de tus datos? Escríbenos a support@nascente.app."
+          ]
         }
       ]
     }
