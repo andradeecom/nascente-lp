@@ -86,6 +86,7 @@ export interface Dictionary {
     updated: string;
     privacy: LegalPage;
     terms: LegalPage;
+    deletion: LegalPage;
   };
 }
 

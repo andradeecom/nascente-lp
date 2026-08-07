@@ -132,7 +132,8 @@ const pt: Dictionary = {
     legalTitle: "Legal",
     legal: [
       { label: "Privacidade", href: "#" },
-      { label: "Termos de uso", href: "#" }
+      { label: "Termos de uso", href: "#" },
+      { label: "Excluir conta", href: "#" }
     ],
     copyright: "© 2026 Nascente · Feito com cuidado para leitores."
   },
@@ -187,7 +188,8 @@ const pt: Dictionary = {
         {
           heading: "Seus direitos",
           body: [
-            "Você pode solicitar acesso, correção ou exclusão dos dados da sua conta a qualquer momento, escrevendo para nós. Excluir sua conta remove seus dados sincronizados conforme descrito acima.",
+            "Você pode excluir sua conta e todos os dados associados a ela diretamente no app, a qualquer momento, em Ajustes → Perfil → Eliminar conta. A exclusão é imediata e permanente, e remove seus dados sincronizados conforme descrito acima.",
+            "Se você não tem mais o app instalado, ou quer solicitar acesso ou correção dos seus dados, escreva para support@nascente.app. Os passos completos, o que é excluído e os prazos de retenção estão descritos na página de exclusão de conta: nascente.app/pt/delete-account.",
             "Como a leitura em si não exige conta, você também pode simplesmente parar de entrar na sua conta — seus dados no aparelho continuam locais e nada mais é sincronizado."
           ]
         },
@@ -292,6 +294,63 @@ const pt: Dictionary = {
         {
           heading: "Contato",
           body: ["Dúvidas sobre estes termos? Escreva para info@nascente.app."]
+        }
+      ]
+    },
+    deletion: {
+      title: "Excluir sua conta e seus dados",
+      intro:
+        "O Nascente, desenvolvido por Andradee Apps, permite que você exclua sua conta e todos os dados associados a ela diretamente no aplicativo, a qualquer momento. Esta página explica como fazer isso, o que é excluído e o que fazer se você não tiver mais o app instalado.",
+      sections: [
+        {
+          heading: "Como excluir sua conta pelo app",
+          body: [
+            "1. Abra o Nascente no seu aparelho.",
+            "2. Toque na aba Ajustes.",
+            "3. Toque em Perfil.",
+            "4. Toque em Eliminar conta.",
+            "5. Leia o aviso de confirmação e toque em Eliminar definitivamente.",
+            "A exclusão é imediata e permanente. Não é possível desfazê-la, e não há período de espera para recuperar a conta."
+          ]
+        },
+        {
+          heading: "Se você não tem mais o app instalado",
+          body: [
+            "Se você desinstalou o Nascente, perdeu o acesso ao seu aparelho ou não consegue entrar na sua conta, escreva para support@nascente.app usando o mesmo endereço de e-mail cadastrado na conta, pedindo a exclusão.",
+            "Respondemos em até 7 dias e concluímos a exclusão em até 30 dias após confirmarmos que o pedido veio da pessoa titular da conta."
+          ]
+        },
+        {
+          heading: "Dados que são excluídos",
+          body: [
+            "Sua conta e as informações de perfil: e-mail, nome e foto de perfil.",
+            "Todo o seu conteúdo de estudo sincronizado: destaques, notas e marcadores.",
+            "Seus planos de leitura: inscrições, progresso, dias concluídos e quaisquer planos gerados por IA que pertençam a você.",
+            "Seu status de assinatura e os contadores de uso dos recursos de IA.",
+            "Esses dados são removidos dos nossos servidores imediatamente, no momento em que você confirma a exclusão."
+          ]
+        },
+        {
+          heading: "Dados que permanecem",
+          body: [
+            "Cópias de segurança: nossos backups criptografados de banco de dados são mantidos por até 7 dias antes de serem sobrescritos automaticamente. Durante esse período, seus dados podem existir apenas nesses backups, dos quais não são restaurados para uso.",
+            "Seu progresso de leitura e sequência de dias salvos localmente no aparelho não estão vinculados à sua conta e continuam funcionando mesmo sem conta — por isso não são apagados pela exclusão. Para removê-los, desinstale o aplicativo.",
+            "Registros de cobrança: se você assinou o Nascente Pro, a Apple, o Google e nosso parceiro de cobrança RevenueCat mantêm os registros da transação pelo prazo exigido pela legislação fiscal e contábil. Esses registros ficam com eles, não conosco, e o cancelamento da assinatura é feito na sua conta Apple ID ou Google Play.",
+            "Registros técnicos sem identificação pessoal, usados para segurança e diagnóstico, podem ser mantidos por até 30 dias."
+          ]
+        },
+        {
+          heading: "Cancelar a assinatura antes de excluir",
+          body: [
+            "Excluir sua conta no Nascente não cancela automaticamente uma assinatura ativa do Nascente Pro, porque a cobrança é gerenciada pela loja onde você assinou.",
+            "Se você tem uma assinatura ativa, cancele-a primeiro nas configurações da sua conta Apple ID ou Google Play e só depois exclua a conta."
+          ]
+        },
+        {
+          heading: "Contato",
+          body: [
+            "Dúvidas sobre a exclusão de conta ou de dados? Escreva para support@nascente.app."
+          ]
         }
       ]
     }
