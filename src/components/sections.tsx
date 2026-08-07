@@ -3,7 +3,7 @@ import { PhoneFrame } from "./phone-frame";
 import { FeatureGlyph, InstagramGlyph, XGlyph } from "./icons";
 import { Wordmark } from "./logo";
 import type { Locale } from "@/i18n/config";
-import type { Dictionary } from "@/i18n/types";
+import type { Dictionary, LegalPageKey } from "@/i18n/types";
 
 const RAYS_MASK = "radial-gradient(circle, transparent 118px, #000 150px, transparent 230px)";
 
@@ -217,11 +217,17 @@ export function ClosingCta({ dict }: { dict: Dictionary }) {
 
 export function Footer({ dict, locale }: { dict: Dictionary; locale: Locale }) {
   const f = dict.footer;
-  const legalLinks = [
-    { label: f.legal[0].label, href: `/${locale}/privacy` },
-    { label: f.legal[1].label, href: `/${locale}/terms` },
-    { label: f.legal[2].label, href: `/${locale}/delete-account` }
-  ];
+  // Key → route. The only place a legal path is written; labels come from the
+  // dictionary by the same key, so the two can't drift out of sync.
+  const legalRoutes: Record<LegalPageKey, string> = {
+    privacy: "privacy",
+    terms: "terms",
+    deletion: "delete-account"
+  };
+  const legalLinks = (Object.keys(legalRoutes) as LegalPageKey[]).map((key) => ({
+    label: f.legal[key],
+    href: `/${locale}/${legalRoutes[key]}`
+  }));
   const columns = [
     { title: f.productTitle, links: f.product },
     { title: f.supportTitle, links: f.support },
