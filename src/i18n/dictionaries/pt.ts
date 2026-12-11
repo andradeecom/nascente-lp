@@ -354,6 +354,15 @@ const pt: Dictionary = {
         }
       ]
     }
+  },
+  unsubscribe: {
+    title: "Cancelar e-mails de pesquisa",
+    intro: "Confirme abaixo para parar de receber os e-mails de pesquisa do Nascente. Você continuará recebendo apenas os e-mails essenciais da sua conta, como confirmação e redefinição de senha.",
+    confirm: "Não quero mais receber",
+    confirming: "Cancelando...",
+    success: "Pronto! Você não receberá mais e-mails de pesquisa do Nascente. Que Deus te abençoe.",
+    error: "Não foi possível concluir agora. Tente novamente em instantes ou escreva para info@nascente.app.",
+    invalid: "Este link é inválido ou está incompleto. Se precisar de ajuda, escreva para info@nascente.app."
   }
 };
 
