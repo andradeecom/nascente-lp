@@ -354,6 +354,15 @@ const en: Dictionary = {
         }
       ]
     }
+  },
+  unsubscribe: {
+    title: "Unsubscribe from research emails",
+    intro: "Confirm below to stop receiving Nascente research emails. You will still receive essential account emails, such as confirmation and password reset.",
+    confirm: "Stop sending me these",
+    confirming: "Unsubscribing...",
+    success: "Done! You will no longer receive Nascente research emails. God bless you.",
+    error: "We couldn't complete this right now. Please try again shortly or write to info@nascente.app.",
+    invalid: "This link is invalid or incomplete. If you need help, write to info@nascente.app."
   }
 };
 

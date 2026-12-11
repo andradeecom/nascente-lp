@@ -99,6 +99,15 @@ export interface Dictionary {
     terms: LegalPage;
     deletion: LegalPage;
   };
+  unsubscribe: {
+    title: string;
+    intro: string;
+    confirm: string;
+    confirming: string;
+    success: string;
+    error: string;
+    invalid: string;
+  };
 }
 
 export interface LegalSection {

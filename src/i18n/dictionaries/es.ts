@@ -355,6 +355,15 @@ const es: Dictionary = {
         }
       ]
     }
+  },
+  unsubscribe: {
+    title: "Cancelar correos de investigación",
+    intro: "Confirma abajo para dejar de recibir los correos de investigación de Nascente. Seguirás recibiendo solo los correos esenciales de tu cuenta, como la confirmación y el restablecimiento de contraseña.",
+    confirm: "No quiero recibir más",
+    confirming: "Cancelando...",
+    success: "¡Listo! Ya no recibirás correos de investigación de Nascente. Que Dios te bendiga.",
+    error: "No se pudo completar ahora. Inténtalo de nuevo en unos instantes o escribe a info@nascente.app.",
+    invalid: "Este enlace no es válido o está incompleto. Si necesitas ayuda, escribe a info@nascente.app."
   }
 };
 
