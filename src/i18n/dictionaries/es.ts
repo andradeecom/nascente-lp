@@ -46,7 +46,7 @@ const es: Dictionary = {
     {
       icon: "book",
       title: "Varias traducciones",
-      body: "Lee gratis en español, portugués e inglés, con la Reina-Valera 1909 y la Bíblia Livre — y clásicas como Almeida en Pro. Cambia con un solo toque."
+      body: "Lee en español, portugués e inglés — Nueva Traducción BibliaTodo, Reina-Valera 1909, Bíblia Livre, Almeida, KJV y más, todo gratis. Cambia con un solo toque."
     },
     {
       icon: "highlight",
@@ -87,7 +87,7 @@ const es: Dictionary = {
     items: [
       {
         q: "¿Nascente es gratis?",
-        a: "Sí. La lectura completa en las traducciones gratuitas y las funciones esenciales son gratuitas. Nascente Pro añade las traducciones clásicas, subrayados, notas, planes de lectura y estudio con IA — pero nunca interrumpe tu lectura."
+        a: "Sí. La lectura, la búsqueda y todas las traducciones de la Biblia son gratuitas. Nascente Pro añade subrayados, notas, marcadores, planes de lectura y estudio con IA — pero nunca interrumpe tu lectura."
       },
       {
         q: "¿Funciona sin internet?",
@@ -95,7 +95,7 @@ const es: Dictionary = {
       },
       {
         q: "¿Qué traducciones están disponibles?",
-        a: "Gratis: la Reina-Valera 1909 (español), la Bíblia Livre (portugués) y la World English Bible (inglés). Pro desbloquea las demás — Nueva Biblia Viva y Sagradas Escrituras 1569, Almeida 1911 y Nova Bíblia Viva, y la KJV y la American Standard Version. Todas incluidas y totalmente sin conexión."
+        a: "Todas gratis. Español: Nueva Traducción BibliaTodo, Reina-Valera 1909, Nueva Biblia Viva y Sagradas Escrituras 1569. Portugués: Bíblia Livre, Almeida 1911 y Nova Bíblia Viva. Inglés: World English Bible, KJV y American Standard Version. Todas incluidas y totalmente sin conexión."
       },
       {
         q: "¿Mis subrayados quedan guardados?",
@@ -107,7 +107,7 @@ const es: Dictionary = {
       },
       {
         q: "¿Qué incluye Nascente Pro?",
-        a: "Las traducciones clásicas, subrayados, notas y marcadores, planes de lectura y estudio con IA (explicaciones, resúmenes de capítulo y devocionales)."
+        a: "Subrayados, notas y marcadores, planes de lectura y estudio con IA (explicaciones, resúmenes de capítulo y devocionales)."
       }
     ]
   },
@@ -227,7 +227,7 @@ const es: Dictionary = {
           heading: "El servicio",
           body: [
             "La lectura de la Biblia, la búsqueda y la navegación básica son gratuitas, ilimitadas y están disponibles sin conexión una vez descargada una traducción — esto nunca cambiará ni requerirá una suscripción.",
-            "Nascente Pro es una suscripción paga que desbloquea la capa de estudio y organización: subrayados, notas, marcadores, planes de lectura, la biblioteca completa de traducciones, la sincronización de esos datos entre dispositivos y las herramientas de estudio con IA."
+            "Nascente Pro es una suscripción paga que desbloquea la capa de estudio y organización: subrayados, notas, marcadores, planes de lectura, la sincronización de esos datos entre dispositivos y las herramientas de estudio con IA."
           ]
         },
         {
