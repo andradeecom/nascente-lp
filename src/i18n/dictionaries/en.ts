@@ -45,7 +45,7 @@ const en: Dictionary = {
     {
       icon: "book",
       title: "Many translations",
-      body: "Read free in English, Portuguese, and Spanish, with Bíblia Livre and Reina-Valera 1909 — plus classics like KJV and Almeida in Pro. Switch with a single tap."
+      body: "Read in English, Portuguese, and Spanish — Nueva Traducción BibliaTodo, Reina-Valera 1909, Bíblia Livre, Almeida, KJV and more, all free. Switch with a single tap."
     },
     {
       icon: "highlight",
@@ -86,7 +86,7 @@ const en: Dictionary = {
     items: [
       {
         q: "Is Nascente free?",
-        a: "Yes. Full reading in the free translations and the essential features are free. Nascente Pro adds the classic translations, highlights, notes, reading plans, and AI-powered study — but it never interrupts your reading."
+        a: "Yes. Reading, search, and every Bible translation are free. Nascente Pro adds highlights, notes, bookmarks, reading plans, and AI-powered study — but it never interrupts your reading."
       },
       {
         q: "Does it work without internet?",
@@ -94,7 +94,7 @@ const en: Dictionary = {
       },
       {
         q: "Which translations are available?",
-        a: "Free: Bíblia Livre (Portuguese), Reina-Valera 1909 (Spanish), and the World English Bible (English). Pro unlocks the rest — Almeida 1911 and the Open Nova/Nueva Biblia Viva, Sagradas Escrituras 1569, and the KJV and American Standard Version. All bundled and fully offline."
+        a: "All free. Portuguese: Bíblia Livre, Almeida 1911, and Nova Bíblia Viva. Spanish: Nueva Traducción BibliaTodo, Reina-Valera 1909, Nueva Biblia Viva, and Sagradas Escrituras 1569. English: World English Bible, KJV, and American Standard Version. All bundled and fully offline."
       },
       {
         q: "Are my highlights saved?",
@@ -106,7 +106,7 @@ const en: Dictionary = {
       },
       {
         q: "What comes with Nascente Pro?",
-        a: "The classic translations, highlights, notes, and bookmarks, reading plans, and AI-powered study (explanations, chapter summaries, and devotionals)."
+        a: "Highlights, notes, and bookmarks, reading plans, and AI-powered study (explanations, chapter summaries, and devotionals)."
       }
     ]
   },
@@ -226,7 +226,7 @@ const en: Dictionary = {
           heading: "The service",
           body: [
             "Reading the Bible, search, and basic navigation are free, unlimited, and available offline once a translation is downloaded — this will never change or require a subscription.",
-            "Nascente Pro is a paid subscription that unlocks the study and organization layer: highlights, notes, bookmarks, reading plans, the full translation library, cross-device sync of that data, and AI-powered study tools."
+            "Nascente Pro is a paid subscription that unlocks the study and organization layer: highlights, notes, bookmarks, reading plans, cross-device sync of that data, and AI-powered study tools."
           ]
         },
         {
