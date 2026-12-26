@@ -142,73 +142,65 @@ const es: Dictionary = {
     backHome: "Volver a Nascente",
     updated: "Última actualización: 19 de julio de 2026",
     privacy: {
-      title: "Política de Privacidad",
-      intro:
-        "Nascente está hecho para funcionar totalmente sin conexión, sin necesidad de crear una cuenta. Esta página explica qué ocurre en las partes de la app que sí usan internet: iniciar sesión, sincronizar tus datos de estudio, las funciones de IA y las suscripciones.",
+      title: "Política de privacidad",
+      updated: "Última actualización el 26 de diciembre de 2026",
+      intro: "Andradee Apps desarrolla Nascente. Puedes leer la Biblia sin conexión y sin crear una cuenta. Esta política explica qué datos se quedan en tu dispositivo y cuáles tratamos cuando te conectas.",
       sections: [
         {
-          heading: "Lectura sin cuenta",
+          heading: "Lectura y sincronización",
           body: [
-            "Puedes leer la Biblia en Nascente sin crear nunca una cuenta. Las traducciones incluidas están en tu dispositivo, y tu progreso de lectura y racha diaria se guardan localmente — no se envía nada a ningún lado.",
-            "Una cuenta solo es necesaria para sincronizar tus datos entre dispositivos o para suscribirte a Nascente Pro."
+            "Las traducciones de la Biblia se guardan en tu dispositivo. En modo invitado, no sincronizamos tu progreso ni tu racha entre dispositivos. El análisis de uso puede registrar capítulos leídos e hitos de lectura consecutiva. Al iniciar sesión, sincronizamos el progreso, los planes de lectura, los resaltados, las notas y los marcadores entre dispositivos. Estos datos pueden revelar intereses religiosos."
           ]
         },
         {
-          heading: "Información que recopilamos",
+          heading: "Tu cuenta",
           body: [
-            "Información de la cuenta: si inicias sesión, recopilamos tu correo electrónico e información básica de perfil del método que elijas — correo y contraseña, Google Sign-In o Apple Sign-In — a través de nuestro proveedor de autenticación, Supabase.",
-            "Contenido sincronizado: si has iniciado sesión, tus subrayados, notas, marcadores, planes de lectura y progreso se almacenan en los servidores de Supabase para sincronizarse entre tus dispositivos. Este contenido está vinculado a tu cuenta y no es visible para otros usuarios.",
-            "Datos enviados a la IA: cuando usas una función de IA (Explicar, resumen de capítulo, devocional, oración sugerida o el generador de planes con IA), el pasaje bíblico correspondiente y, en el caso del generador de planes, el tema que escribiste se envían a nuestro proveedor de IA para generar la respuesta. No enviamos tus subrayados, notas ni datos de la cuenta al proveedor de IA.",
-            "Estado de la suscripción: tu nivel (Pro o gratuito) se almacena en nuestra base de datos y se mantiene sincronizado con nuestro socio de facturación, RevenueCat, para que tu compra se reconozca en todos tus dispositivos."
+            "Nuestra API y nuestra base de datos PostgreSQL se alojan en Hetzner. Usamos Better Auth para iniciar sesión con correo y contraseña, Apple o Google. Tratamos el identificador de la cuenta, el correo, el nombre, el idioma, los datos de sesión y los datos de perfil que comparte el proveedor de acceso. Las fotos de perfil son opcionales y se guardan de forma privada en Cloudflare R2 con enlaces firmados temporales."
           ]
         },
         {
-          heading: "Cómo usamos tu información",
+          heading: "Análisis de uso y grabaciones de sesión",
           body: [
-            "Para ofrecer el servicio que estás usando: autenticar tu cuenta, sincronizar tus datos de estudio entre dispositivos, generar contenido de estudio con IA y reconocer tu suscripción Pro.",
-            "No vendemos tus datos, y no usamos rastreadores publicitarios ni SDKs de análisis de terceros en Nascente."
+            "Usamos PostHog para entender el uso de Nascente y diagnosticar errores, también en modo invitado. Puede recibir identificadores de dispositivo y sesión, versiones de la aplicación, informes de fallos, pantallas visitadas y acciones como abrir un libro, capítulo o traducción. Al iniciar sesión, vinculamos los eventos a tu identificador de usuario.",
+            "PostHog puede grabar interacciones para reproducir sesiones. Lo configuramos para ocultar los campos de texto y las imágenes. Otros textos visibles, incluido el contenido de estudio, pueden aparecer en las grabaciones."
           ]
         },
         {
-          heading: "Terceros con los que trabajamos",
+          heading: "Seguridad y actualizaciones",
           body: [
-            "Supabase — aloja nuestra base de datos y gestiona la autenticación (correo/contraseña, Google Sign-In, Apple Sign-In) y la sincronización de tus subrayados, notas, marcadores y planes de lectura.",
-            "Google (API Gemini) — procesa el texto bíblico (y, en el generador de planes con IA, el tema que escribiste) necesario para generar el contenido de estudio con IA. No le enviamos tus subrayados, notas ni identidad.",
-            "RevenueCat — gestiona el estado de la suscripción y vincula tu compra a tu cuenta.",
-            "Apple App Store / Google Play — procesan el pago de tu suscripción directamente. Nascente nunca recibe ni almacena los datos de tu tarjeta de pago."
+            "Cloudflare ayuda a proteger el tráfico de red. Usamos Hot Updater para distribuir actualizaciones. Estos servicios pueden tratar direcciones IP, identificadores de instalación, versiones y eventos de actualización."
           ]
         },
         {
-          heading: "Retención de datos",
+          heading: "Herramientas de estudio con IA",
           body: [
-            "Los subrayados, notas y marcadores eliminados se conservan hasta 90 días (para permitir que la eliminación se sincronice en todos tus dispositivos) antes de eliminarse permanentemente.",
-            "Los planes de lectura privados generados por IA que se eliminen, se completen o queden inactivos durante 30 días se eliminan permanentemente mediante un proceso automático. Los planes que estás usando activamente nunca se eliminan de esta forma.",
-            "Si eliminas tu cuenta, tus subrayados, notas, marcadores, planes de lectura y progreso sincronizados se borran de nuestros servidores. El contenido ya descargado en un dispositivo donde no has iniciado sesión, o que nunca se sincronizó, no se ve afectado por esto."
+            "Cuando solicitas contenido de IA, enviamos a Google Gemini el pasaje o la referencia correspondiente y el tema que introduzcas para un plan. Evita incluir datos personales en tus solicitudes. Podemos guardar en caché el contenido generado y registrar el uso para gestionar límites y costes."
           ]
         },
         {
-          heading: "Tus derechos",
+          heading: "Pagos",
           body: [
-            "Puedes eliminar tu cuenta y todos los datos asociados a ella directamente desde la app, en cualquier momento, en Ajustes → Perfil → Eliminar cuenta. La eliminación es inmediata y permanente, y borra tus datos sincronizados como se describe arriba.",
-            "Si ya no tienes la app instalada, o quieres solicitar acceso o corrección de tus datos, escríbenos a support@nascente.app. Los pasos completos, qué se elimina y los plazos de conservación están descritos en la página de eliminación de cuenta: nascente.app/es/delete-account.",
-            "Como la lectura en sí no requiere cuenta, también puedes simplemente dejar de iniciar sesión — tus datos en el dispositivo siguen siendo locales y nada más se sincroniza."
+            "Apple o Google procesa los pagos. RevenueCat utiliza identificadores de cuenta, registros de compras y restauraciones y el estado de la suscripción para gestionar el acceso Pro. No recibimos los datos de tu tarjeta ni vendemos tus datos personales."
           ]
         },
         {
-          heading: "Menores de edad",
+          heading: "Correo electrónico",
           body: [
-            "Nascente no está dirigido a menores de 13 años, y no recopilamos intencionalmente información de cuenta perteneciente a ellos."
+            "Resend envía los mensajes de verificación y restablecimiento de contraseña. Podemos pedirte tu opinión según tu plan y su antigüedad. Registramos los envíos y las bajas. El enlace de baja solo cancela los correos de investigación. Seguirás recibiendo los mensajes de la cuenta."
           ]
         },
         {
-          heading: "Cambios en esta política",
+          heading: "Conservación y eliminación",
           body: [
-            "Si hacemos cambios relevantes en esta política, actualizaremos la fecha de abajo y, cuando corresponda, te avisaremos en la app."
+            "Conservamos los datos sincronizados para ofrecer las funciones de la cuenta. Los resaltados, notas y marcadores eliminados pueden borrarse definitivamente tras 90 días para sincronizar las eliminaciones. Los planes privados de IA inactivos pueden borrarse tras 30 días. Las copias de seguridad y la copia temporal de la migración en Supabase pueden conservar datos tras su eliminación hasta que se borren esas copias.",
+            "Para eliminar tu cuenta y el contenido sincronizado, ve a Ajustes → Perfil → Eliminar cuenta. Pueden quedar copias locales en otros dispositivos. Cancela la suscripción por separado en la tienda. Las tiendas y los proveedores pueden conservar registros de transacciones."
           ]
         },
         {
-          heading: "Contacto",
-          body: ["¿Dudas sobre esta política? Escríbenos a info@nascente.app."]
+          heading: "Tus derechos y contacto",
+          body: [
+            "Para solicitar acceso, rectificación o eliminación de datos o consultar sobre las grabaciones, escribe a support@nascente.app. Para otras cuestiones de privacidad, contacta con info@nascente.app. Nascente no se dirige a menores de 13 años y no recopilamos deliberadamente datos de cuenta de esos menores. Actualizamos la fecha de esta política cuando cambia."
+          ]
         }
       ]
     },
@@ -299,6 +291,7 @@ const es: Dictionary = {
       ]
     },
     deletion: {
+      updated: "Última actualización el 26 de diciembre de 2026",
       title: "Eliminar tu cuenta y tus datos",
       intro:
         "Nascente, desarrollado por Andradee Apps, te permite eliminar tu cuenta y todos los datos asociados a ella directamente desde la aplicación, en cualquier momento. Esta página explica cómo hacerlo, qué se elimina y qué hacer si ya no tienes la app instalada.",
@@ -328,16 +321,16 @@ const es: Dictionary = {
             "Todo tu contenido de estudio sincronizado: destacados, notas y marcadores.",
             "Tus planes de lectura: inscripciones, progreso, días completados y cualquier plan generado con IA que te pertenezca.",
             "Tu estado de suscripción y los contadores de uso de las funciones de IA.",
-            "Estos datos se eliminan de nuestros servidores de forma inmediata, en el momento en que confirmas la eliminación."
+            "Eliminamos la cuenta de la base de datos activa cuando se completa la eliminación. La foto de perfil se pone en cola para su eliminación."
           ]
         },
         {
           heading: "Datos que permanecen",
           body: [
-            "Copias de seguridad: nuestras copias de seguridad cifradas de la base de datos se conservan hasta 7 días antes de sobrescribirse automáticamente. Durante ese periodo, tus datos pueden existir únicamente en esas copias, desde las cuales no se restauran para su uso.",
-            "Tu progreso de lectura y tu racha guardados localmente en el dispositivo no están vinculados a tu cuenta y siguen funcionando sin ella, por lo que no se borran al eliminar la cuenta. Para eliminarlos, desinstala la aplicación.",
+            "Las copias de seguridad y la copia temporal de la migración en Supabase pueden conservar datos tras su eliminación hasta que se borren esas copias.",
+            "Pueden quedar copias en tus dispositivos. Para borrar los datos locales, elimina la aplicación y sus datos de cada dispositivo.",
             "Registros de facturación: si te suscribiste a Nascente Pro, Apple, Google y nuestro socio de facturación RevenueCat conservan los registros de la transacción durante el plazo exigido por la legislación fiscal y contable. Esos registros están en su poder, no en el nuestro, y la cancelación de la suscripción se realiza en tu cuenta de Apple ID o Google Play.",
-            "Los registros técnicos sin identificación personal, utilizados para seguridad y diagnóstico, pueden conservarse hasta 30 días."
+            "PostHog puede conservar registros de uso y diagnóstico. Para solicitar ayuda con la eliminación, escribe a support@nascente.app."
           ]
         },
         {

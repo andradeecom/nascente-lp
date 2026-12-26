@@ -142,72 +142,64 @@ const en: Dictionary = {
     updated: "Last updated: July 19, 2026",
     privacy: {
       title: "Privacy Policy",
-      intro:
-        "Nascente is built to work fully offline, with no account required. This page explains what happens on the parts of the app that do use the network: signing in, syncing your study data, AI features, and subscriptions.",
+      updated: "Last updated December 26, 2026",
+      intro: "Andradee Apps develops Nascente. You can read the Bible offline without an account. This policy explains what stays on your device and what we process when you connect.",
       sections: [
         {
-          heading: "Reading without an account",
+          heading: "Reading and sync",
           body: [
-            "You can read the Bible in Nascente without ever creating an account. The bundled translations live on your device, and your reading progress and streak are stored locally — nothing is sent anywhere.",
-            "An account is only needed to sync your data across devices or to subscribe to Nascente Pro."
+            "Bible translations are stored on your device. Guest progress and streaks do not sync across devices. Analytics can still record chapters read and streak milestones. When you sign in, we sync progress, reading plans, highlights, notes and bookmarks across devices. Reading and study data may reveal religious interests."
           ]
         },
         {
-          heading: "Information we collect",
+          heading: "Your account",
           body: [
-            "Account information: if you sign in, we collect your email address and basic profile info from the sign-in method you choose — email and password, Google Sign-In, or Apple Sign-In — through our authentication provider, Supabase.",
-            "Synced content: if you're signed in, your highlights, notes, bookmarks, reading-plan enrollments and progress are stored on Supabase's servers so they sync across your devices. This content is scoped to your account and not visible to other users.",
-            "AI inputs: when you use an AI study feature (Explain, chapter summary, devotional, prayer prompt, or the AI plan generator), the relevant Bible passage and, for the plan generator, your topic prompt are sent to our AI provider to generate a response. We do not send your highlights, notes, or account details to the AI provider.",
-            "Subscription status: your Pro/free tier is stored in our database and kept in sync with our billing partner, RevenueCat, so your purchase is recognized across devices."
+            "Our API and PostgreSQL database run on Hetzner. We use Better Auth for email and password sign-in and for sign-in with Apple or Google. We process your user ID, email, name, language, session information and the profile details your sign-in provider shares. Optional profile photos are stored privately in Cloudflare R2 and served through temporary signed links."
           ]
         },
         {
-          heading: "How we use your information",
+          heading: "Analytics and session recordings",
           body: [
-            "To provide the service you're using: signing you in, syncing your study data across devices, generating AI study content, and recognizing your Pro subscription.",
-            "We do not sell your data, and we do not use advertising trackers or third-party analytics SDKs in Nascente."
+            "We use PostHog to understand how people use Nascente and to diagnose errors, including in guest mode. It can receive device and session identifiers, app versions, crash reports, screens visited and actions such as opening a book, chapter or translation. We link events to your user ID when you sign in.",
+            "PostHog can record interactions for session replay. We configure it to mask text inputs and images. Other visible text, including study content, may appear in recordings."
           ]
         },
         {
-          heading: "Third parties we work with",
+          heading: "Security and updates",
           body: [
-            "Supabase — hosts our database and handles authentication (email/password, Google Sign-In, Apple Sign-In) and the sync of your highlights, notes, bookmarks, and reading-plan data.",
-            "Google (Gemini API) — processes the Bible passage text (and, for the AI plan generator, your topic prompt) needed to generate AI study content. We don't send it your highlights, notes, or identity.",
-            "RevenueCat — manages subscription status and links your purchase to your account.",
-            "Apple App Store / Google Play — process your subscription payment directly. Nascente never receives or stores your payment card details."
+            "Cloudflare helps protect network traffic. We use Hot Updater to deliver app updates. These services may process IP addresses, installation identifiers, version numbers and update events."
           ]
         },
         {
-          heading: "Data retention",
+          heading: "AI study tools",
           body: [
-            "Deleted highlights, notes, and bookmarks are kept for up to 90 days (to let the deletion sync to all your devices) before being permanently removed.",
-            "Private AI-generated reading plans that are removed, finished, or left inactive for 30 days are permanently deleted by an automated process. Plans you're actively working through are never deleted this way.",
-            "If you delete your account, your synced highlights, notes, bookmarks, reading plans, and progress are deleted from our servers. Content already downloaded to a device you're signed out of, or that was never synced, is not affected by this."
+            "When you request AI content, we send Google Gemini the relevant passage or reference and any topic you enter for a plan. Avoid including personal information in prompts. We may cache generated content and record usage to manage limits and costs."
           ]
         },
         {
-          heading: "Your rights",
+          heading: "Payments",
           body: [
-            "You can delete your account and all data associated with it directly in the app, at any time, under Settings → Profile → Delete Account. Deletion is immediate and permanent, and removes your synced data as described above.",
-            "If you no longer have the app installed, or want to request access to or correction of your data, write to support@nascente.app. The full steps, what is deleted, and retention periods are described on the account deletion page: nascente.app/en/delete-account.",
-            "Because reading itself doesn't require an account, you can also simply stop signing in — your on-device data stays local and nothing further is synced."
+            "Apple or Google processes payments. RevenueCat uses account identifiers, purchase and restore records and subscription status to manage Pro access. We do not receive your payment card details or sell your personal data."
           ]
         },
         {
-          heading: "Children",
+          heading: "Email",
           body: [
-            "Nascente is not directed at children under 13, and we do not knowingly collect account information from them."
+            "Resend delivers verification and password reset messages. We may also invite you to give feedback based on your plan and how long you have used it. We record invitations and opt-outs. The unsubscribe link stops research emails only. Account emails continue."
           ]
         },
         {
-          heading: "Changes to this policy",
+          heading: "Retention and deletion",
           body: [
-            "If we make material changes to this policy, we'll update the date below and, where appropriate, notify you in the app."
+            "We keep synced data to provide your account. Deleted highlights, notes and bookmarks become eligible for cleanup after 90 days so deletions can sync. Inactive private AI plans may be removed after 30 days. Backups and the temporary migration copy on Supabase may retain data after deletion until those copies are removed.",
+            "To delete your account and synced content, open Settings → Profile → Delete Account. Local copies may remain on other devices. Cancel subscriptions separately in the store. Stores and service providers may retain transaction records."
           ]
         },
         {
-          heading: "Contact",
-          body: ["Questions about this policy? Write to info@nascente.app."]
+          heading: "Your choices and contact",
+          body: [
+            "For access, corrections, deletion or questions about recordings, email support@nascente.app. For other privacy questions, contact info@nascente.app. Nascente is not directed at children under 13. We do not knowingly collect account information from them. We update the date above when this policy changes."
+          ]
         }
       ]
     },
@@ -298,6 +290,7 @@ const en: Dictionary = {
       ]
     },
     deletion: {
+      updated: "Last updated December 26, 2026",
       title: "Delete your account and data",
       intro:
         "Nascente, developed by Andradee Apps, lets you delete your account and all data associated with it directly in the app, at any time. This page explains how to do that, what gets deleted, and what to do if you no longer have the app installed.",
@@ -327,16 +320,16 @@ const en: Dictionary = {
             "All of your synced study content: highlights, notes, and bookmarks.",
             "Your reading plans: enrollments, progress, completed days, and any AI-generated plans you own.",
             "Your subscription status and AI feature usage counters.",
-            "This data is removed from our servers immediately, at the moment you confirm the deletion."
+            "We remove the account from the active database when deletion succeeds. Profile photos are queued for removal."
           ]
         },
         {
           heading: "Data that is retained",
           body: [
-            "Backups: our encrypted database backups are retained for up to 7 days before being automatically overwritten. During that window your data may exist only in those backups, from which it is not restored for use.",
-            "Your reading progress and streak stored locally on your device are not tied to your account and keep working without one, so they are not erased by account deletion. To remove them, uninstall the app.",
+            "Backups and the temporary migration copy on Supabase may retain data after deletion until those copies are removed.",
+            "Copies on your devices may remain. To remove local data, delete the app and its data on each device.",
             "Billing records: if you subscribed to Nascente Pro, Apple, Google, and our billing partner RevenueCat retain transaction records for the period required by tax and accounting law. Those records are held by them, not by us, and subscriptions are cancelled in your Apple ID or Google Play account.",
-            "Technical logs that do not identify you personally, used for security and diagnostics, may be retained for up to 30 days."
+            "Analytics and diagnostic records may remain with PostHog. Contact support@nascente.app for help requesting deletion."
           ]
         },
         {

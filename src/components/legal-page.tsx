@@ -28,7 +28,7 @@ export function LegalPageLayout({
         <h1 className="mt-6 text-balance font-serif text-[36px] font-semibold leading-[1.1] tracking-[-0.6px] text-text-primary sm:text-[44px]">
           {page.title}
         </h1>
-        <p className="mt-3 text-[14px] text-text-tertiary">{dict.legal.updated}</p>
+        <p className="mt-3 text-[14px] text-text-tertiary">{page.updated ?? dict.legal.updated}</p>
         <p className="mt-6 text-[17px] leading-[1.65] text-text-secondary">{page.intro}</p>
 
         <div className="mt-12 flex flex-col gap-10 border-t border-border-warm pt-10">

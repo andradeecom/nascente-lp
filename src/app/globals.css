@@ -14,10 +14,9 @@
   light-only, so there is no .dark block.
 */
 @theme {
-  --font-sans: var(--font-system), -apple-system, BlinkMacSystemFont, "Segoe UI",
-    system-ui, sans-serif;
-  --font-serif: var(--font-literata), Georgia, "Times New Roman", serif;
-  --font-serif-alt: var(--font-source-serif), Georgia, serif;
+  --font-sans: var(--font-system), -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --font-serif: "Literata Variable", Georgia, "Times New Roman", serif;
+  --font-serif-alt: "Source Serif 4 Variable", Georgia, serif;
 
   /* Nascente-specific tokens (no shadcn equivalent — kept as-is). */
   --color-primary-hover: #3a5740;
