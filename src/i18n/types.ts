@@ -116,6 +116,7 @@ export interface LegalSection {
 }
 
 export interface LegalPage {
+  updated?: string;
   title: string;
   intro: string;
   sections: LegalSection[];

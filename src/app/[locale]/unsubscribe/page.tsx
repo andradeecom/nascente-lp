@@ -10,12 +10,16 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/unsubscr
   const { locale } = await params;
   if (!isLocale(locale)) return {};
   const dict = await getDictionary(locale);
-  return { title: `${dict.unsubscribe.title} — Nascente`, robots: { index: false, follow: false } };
+  return { title: `${dict.unsubscribe.title} — Nascente`, referrer: "no-referrer", robots: { index: false, follow: false } };
 }
 
 export default async function UnsubscribePage({ params, searchParams }: PageProps<"/[locale]/unsubscribe">) {
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
+  const origin = process.env.NASCENTE_API_URL;
+  const endpoint = origin && URL.canParse(origin) && new URL(origin).protocol === "https:"
+    ? new URL(origin).origin + "/v1/research/unsubscribe"
+    : undefined;
   const { u, s } = await searchParams;
   const dict = await getDictionary(locale);
 
@@ -29,6 +33,7 @@ export default async function UnsubscribePage({ params, searchParams }: PageProp
         </h1>
         <p className="mt-6 text-[17px] leading-[1.65] text-text-secondary">{dict.unsubscribe.intro}</p>
         <UnsubscribeForm
+          endpoint={endpoint}
           copy={dict.unsubscribe}
           userId={typeof u === "string" ? u : undefined}
           signature={typeof s === "string" ? s : undefined}
