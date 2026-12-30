@@ -1,7 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { Globe } from "lucide-react";
+import { Globe } from "@/components/phosphor";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { locales, type Locale } from "@/i18n/config";
 
