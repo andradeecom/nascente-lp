@@ -1,10 +1,4 @@
-export type FeatureIcon =
-  | "offline"
-  | "book"
-  | "highlight"
-  | "plans"
-  | "sync"
-  | "themes";
+export type FeatureIcon = "offline" | "book" | "highlight" | "plans" | "sync" | "themes";
 
 export interface FooterLink {
   label: string;
@@ -22,7 +16,39 @@ export type LegalPageKey = "privacy" | "terms" | "deletion";
 
 export type LegalLinkLabels = Record<LegalPageKey, string>;
 
+export interface LandingCopy {
+  eyebrow: string;
+  title: string;
+  intro: string;
+  download: string;
+  android: string;
+  features: [string, string][];
+  light: string;
+  dark: string;
+  verse: string;
+  lightCaption: string;
+  darkCaption: string;
+  faqLabel: string;
+  faqTitle: string;
+  contact: string;
+  contactLink: string;
+  faq: [string, string][];
+  close: string;
+  closeSub: string;
+  featuresLabel: string;
+  themesLabel: string;
+  languageLabel: string;
+  contactLabel: string;
+  carousel: {
+    title: string;
+    slides: string[];
+    language: string;
+    descriptions: string[];
+  };
+}
+
 export interface Dictionary {
+  landing: LandingCopy;
   meta: {
     title: string;
     description: string;

@@ -2,6 +2,58 @@ import type { Dictionary } from "../types";
 
 // Portuguese — verbatim from the approved design (Nascente Landing).
 const pt: Dictionary = {
+  landing: {
+    eyebrow: "Bíblia offline",
+    title: "A Palavra, com toda a calma que ela merece.",
+    intro: "Leia a Bíblia offline, explore traduções gratuitas e estude no seu ritmo com o Nascente.",
+    download: "Baixar na App Store",
+    android: "Android em breve",
+    features: [
+      ["Leia offline", "As traduções da Bíblia vêm no aplicativo, prontas para ler sem conexão."],
+      ["Destaques e notas", "Com o Pro, destaque versículos, salve marcadores e escreva notas pessoais."],
+      [
+        "Estudo e planos de leitura",
+        "Explore planos e ferramentas de estudo com IA no Pro. A geração com IA requer internet."
+      ]
+    ],
+    light: "TEMA 01 · CLARO",
+    dark: "TEMA 02 · ESCURO",
+    verse: "No princípio era o Verbo, e o Verbo estava com Deus.",
+    lightCaption: "Uma leitura clara durante o dia",
+    darkCaption: "Uma leitura tranquila à noite",
+    faqLabel: "Perguntas e respostas",
+    faqTitle: "Tudo o que você quer saber.",
+    contact: "Ainda tem dúvidas?",
+    contactLink: "Escreva para nós",
+    faq: [
+      [
+        "O Nascente é gratuito?",
+        "A leitura, a busca e todas as traduções incluídas são gratuitas. O Pro adiciona destaques, notas, marcadores, planos e estudo com IA."
+      ],
+      [
+        "Meus destaques ficam salvos offline?",
+        "Destaques, marcadores e notas são salvos no aparelho e sincronizados quando você entra na conta e está online."
+      ],
+      ["Está disponível para iPhone e Android?", "Disponível para iPhone. A versão para Android chegará em breve."]
+    ],
+    close: "Comece a ler hoje, com calma.",
+    closeSub: "Leitura gratuita · Acesso offline",
+    featuresLabel: "Recursos",
+    themesLabel: "Temas de leitura",
+    languageLabel: "Idioma",
+    contactLabel: "Contato",
+    carousel: {
+      title: "Conheça o aplicativo",
+      slides: ["Início", "Bíblia", "Planos", "Estudo"],
+      language: "Telas em inglês",
+      descriptions: [
+        "Tela inicial com versículo do dia e progresso de leitura",
+        "Leitor da Bíblia mostrando o início de Gênesis",
+        "Planos de leitura e progresso",
+        "Versículos destacados na área de estudo"
+      ]
+    }
+  },
   meta: {
     title: "Nascente — A Bíblia para ler com calma",
     description:
@@ -143,7 +195,8 @@ const pt: Dictionary = {
     privacy: {
       title: "Política de Privacidade",
       updated: "Última atualização em 26 de dezembro de 2026",
-      intro: "A Andradee Apps desenvolve o Nascente. Você pode ler a Bíblia offline sem criar uma conta. Esta política explica quais dados ficam no seu dispositivo e quais tratamos quando você se conecta.",
+      intro:
+        "A Andradee Apps desenvolve o Nascente. Você pode ler a Bíblia offline sem criar uma conta. Esta política explica quais dados ficam no seu dispositivo e quais tratamos quando você se conecta.",
       sections: [
         {
           heading: "Leitura e sincronização",
@@ -341,16 +394,15 @@ const pt: Dictionary = {
         },
         {
           heading: "Contato",
-          body: [
-            "Dúvidas sobre a exclusão de conta ou de dados? Escreva para support@nascente.app."
-          ]
+          body: ["Dúvidas sobre a exclusão de conta ou de dados? Escreva para support@nascente.app."]
         }
       ]
     }
   },
   unsubscribe: {
     title: "Cancelar e-mails de pesquisa",
-    intro: "Confirme abaixo para parar de receber os e-mails de pesquisa do Nascente. Você continuará recebendo apenas os e-mails essenciais da sua conta, como confirmação e redefinição de senha.",
+    intro:
+      "Confirme abaixo para parar de receber os e-mails de pesquisa do Nascente. Você continuará recebendo apenas os e-mails essenciais da sua conta, como confirmação e redefinição de senha.",
     confirm: "Não quero mais receber",
     confirming: "Cancelando...",
     success: "Pronto! Você não receberá mais e-mails de pesquisa do Nascente. Que Deus te abençoe.",

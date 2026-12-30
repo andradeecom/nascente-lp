@@ -2,33 +2,24 @@ import { notFound } from "next/navigation";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { isLocale } from "@/i18n/config";
 import { Nav } from "@/components/nav";
-import { Faq } from "@/components/faq";
-import {
-  ClosingCta,
-  FeatureGrid,
-  Footer,
-  Hero,
-  ReadingFeature,
-  Themes,
-  ValueProp,
-} from "@/components/sections";
+import { Landing } from "@/components/landing";
+import { localizedAlternates } from "@/lib/site-metadata";
+import { Footer } from "@/components/sections";
+
+export async function generateMetadata({ params }: PageProps<"/[locale]">) {
+  const { locale } = await params;
+  return isLocale(locale) ? { alternates: localizedAlternates(locale) } : {};
+}
 
 export default async function LandingPage({ params }: PageProps<"/[locale]">) {
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
   const dict = await getDictionary(locale);
-
   return (
-    <main className="overflow-x-hidden bg-background text-foreground">
+    <>
       <Nav dict={dict} locale={locale} />
-      <Hero dict={dict} />
-      <ValueProp dict={dict} />
-      <ReadingFeature dict={dict} />
-      <FeatureGrid dict={dict} />
-      <Themes dict={dict} />
-      <Faq dict={dict.faq} />
-      <ClosingCta dict={dict} />
+      <Landing copy={dict.landing} />
       <Footer dict={dict} locale={locale} />
-    </main>
+    </>
   );
 }

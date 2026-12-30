@@ -216,61 +216,17 @@ export function ClosingCta({ dict }: { dict: Dictionary }) {
 }
 
 export function Footer({ dict, locale }: { dict: Dictionary; locale: Locale }) {
-  const f = dict.footer;
-  // Key → route. The only place a legal path is written; labels come from the
-  // dictionary by the same key, so the two can't drift out of sync.
-  const legalRoutes: Record<LegalPageKey, string> = {
-    privacy: "privacy",
-    terms: "terms",
-    deletion: "delete-account"
-  };
-  const legalLinks = (Object.keys(legalRoutes) as LegalPageKey[]).map((key) => ({
-    label: f.legal[key],
-    href: `/${locale}/${legalRoutes[key]}`
-  }));
-  const columns = [
-    { title: f.productTitle, links: f.product },
-    { title: f.supportTitle, links: f.support },
-    { title: f.legalTitle, links: legalLinks }
-  ];
-
   return (
-    <footer className="mx-auto max-w-[1180px] px-6 pb-12 pt-20 sm:px-8">
-      <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
-        <div>
-          <Wordmark />
-          <p className="mt-[18px] max-w-[280px] font-serif text-[16px] italic leading-[1.55] text-text-secondary">
-            {f.tagline}
-          </p>
-          <p className="mt-[18px] text-[14px] text-text-tertiary">{f.site}</p>
-        </div>
-        {columns.map((col) => (
-          <div key={col.title}>
-            <p className="text-[12px] font-bold uppercase tracking-[1.2px] text-text-tertiary">{col.title}</p>
-            <div className="mt-4 flex flex-col gap-3">
-              {col.links.map((link) => (
-                <a
-                  key={link.label}
-                  href={link.href}
-                  className="text-[15px] text-[#4A4A46] transition-colors hover:text-primary"
-                >
-                  {link.label}
-                </a>
-              ))}
-            </div>
-          </div>
-        ))}
-      </div>
-      <div className="mt-[52px] flex flex-wrap items-center justify-between gap-3.5 border-t border-border-warm pt-[26px]">
-        <p className="text-[14px] text-text-tertiary">{f.copyright}</p>
-        <div className="flex items-center gap-[18px] text-text-tertiary">
-          <a href="#" aria-label="Instagram" className="transition-colors hover:text-primary">
-            <InstagramGlyph width={20} height={20} />
-          </a>
-          <a href="#" aria-label="X" className="transition-colors hover:text-primary">
-            <XGlyph width={20} height={20} />
-          </a>
-        </div>
+    <footer className="lp-footer">
+      <div>
+        <span>© {new Date().getFullYear()} Nascente</span>
+        <nav aria-label={dict.footer.legalTitle}>
+          <a href={`/${locale}/privacy`}>{dict.footer.legal.privacy}</a>
+          <a href={`/${locale}/terms`}>{dict.footer.legal.terms}</a>
+          <a href={`/${locale}/delete-account`}>{dict.footer.legal.deletion}</a>
+          <a href="mailto:info@nascente.app">{dict.landing.contactLabel}</a>
+        </nav>
+        <span>nascente.app</span>
       </div>
     </footer>
   );

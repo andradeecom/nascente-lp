@@ -2,6 +2,55 @@ import type { Dictionary } from "../types";
 
 // English — mirrors the approved pt/es copy for the Nascente Landing.
 const en: Dictionary = {
+  landing: {
+    eyebrow: "Read offline",
+    title: "Read Scripture without the noise.",
+    intro: "Read the Bible offline, explore free translations, and study at your own pace with Nascente.",
+    download: "Download on the App Store",
+    android: "Android coming soon",
+    features: [
+      ["Read offline", "Bible translations come with the app, ready to read without an internet connection."],
+      ["Highlights & notes", "With Pro, highlight verses, save bookmarks, and keep personal notes."],
+      ["Study & reading plans", "Explore reading plans and AI study tools with Pro. AI generation requires internet."]
+    ],
+    light: "THEME 01 · LIGHT",
+    dark: "THEME 02 · DARK",
+    verse: "In the beginning was the Word, and the Word was with God.",
+    lightCaption: "Clear reading for the daytime",
+    darkCaption: "Comfortable reading in the evening",
+    faqLabel: "Questions & answers",
+    faqTitle: "Everything you want to know.",
+    contact: "Still have questions?",
+    contactLink: "Email us",
+    faq: [
+      [
+        "Is Nascente free?",
+        "Reading, search, and all bundled translations are free. Pro adds highlights, notes, bookmarks, plans, and AI study."
+      ],
+      [
+        "Are my highlights saved offline?",
+        "Highlights, bookmarks, and notes are stored on your device and sync when you are signed in and online."
+      ],
+      ["Is there an Android and iPhone version?", "Available on iPhone. Android is coming soon."]
+    ],
+    close: "Start reading today, calmly.",
+    closeSub: "Free Bible reading · Offline access",
+    featuresLabel: "Features",
+    themesLabel: "Reading themes",
+    languageLabel: "Language",
+    contactLabel: "Contact",
+    carousel: {
+      title: "Explore the app",
+      slides: ["Home", "Bible", "Plans", "Study"],
+      language: "App screens",
+      descriptions: [
+        "Home screen with verse of the day and reading progress",
+        "Bible reader showing the beginning of Genesis",
+        "Reading plans and their progress",
+        "Highlighted verses in the study section"
+      ]
+    }
+  },
   meta: {
     title: "Nascente — A Bible made for calm reading",
     description:
@@ -143,7 +192,8 @@ const en: Dictionary = {
     privacy: {
       title: "Privacy Policy",
       updated: "Last updated December 26, 2026",
-      intro: "Andradee Apps develops Nascente. You can read the Bible offline without an account. This policy explains what stays on your device and what we process when you connect.",
+      intro:
+        "Andradee Apps develops Nascente. You can read the Bible offline without an account. This policy explains what stays on your device and what we process when you connect.",
       sections: [
         {
           heading: "Reading and sync",
@@ -341,16 +391,15 @@ const en: Dictionary = {
         },
         {
           heading: "Contact",
-          body: [
-            "Questions about account or data deletion? Write to support@nascente.app."
-          ]
+          body: ["Questions about account or data deletion? Write to support@nascente.app."]
         }
       ]
     }
   },
   unsubscribe: {
     title: "Unsubscribe from research emails",
-    intro: "Confirm below to stop receiving Nascente research emails. You will still receive essential account emails, such as confirmation and password reset.",
+    intro:
+      "Confirm below to stop receiving Nascente research emails. You will still receive essential account emails, such as confirmation and password reset.",
     confirm: "Stop sending me these",
     confirming: "Unsubscribing...",
     success: "Done! You will no longer receive Nascente research emails. God bless you.",
