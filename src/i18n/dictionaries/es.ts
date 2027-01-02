@@ -3,6 +3,58 @@ import type { Dictionary } from "../types";
 // Spanish — first-pass translation of the approved PT copy.
 // Review with a native ES copywriter before launch.
 const es: Dictionary = {
+  landing: {
+    eyebrow: "Biblia sin conexión",
+    title: "La Palabra, con toda la calma que merece.",
+    intro: "Lee la Biblia sin conexión, explora traducciones gratuitas y estudia a tu ritmo con Nascente.",
+    download: "Descargar en App Store",
+    android: "Android próximamente",
+    features: [
+      ["Lee sin conexión", "Las traducciones de la Biblia vienen incluidas, listas para leer sin conexión."],
+      ["Resaltados y notas", "Con Pro, resalta versículos, guarda marcadores y escribe notas personales."],
+      [
+        "Estudio y planes de lectura",
+        "Explora planes y herramientas de estudio con IA en Pro. Generar contenido con IA requiere internet."
+      ]
+    ],
+    light: "TEMA 01 · CLARO",
+    dark: "TEMA 02 · OSCURO",
+    verse: "En el principio era el Verbo, y el Verbo era con Dios.",
+    lightCaption: "Una lectura clara durante el día",
+    darkCaption: "Una lectura tranquila por la noche",
+    faqLabel: "Preguntas y respuestas",
+    faqTitle: "Todo lo que quieres saber.",
+    contact: "¿Tienes dudas?",
+    contactLink: "Escríbenos",
+    faq: [
+      [
+        "¿Nascente es gratuito?",
+        "La lectura, la búsqueda y todas las traducciones incluidas son gratuitas. Pro añade resaltados, notas, marcadores, planes y estudio con IA."
+      ],
+      [
+        "¿Se guardan mis resaltados sin conexión?",
+        "Los resaltados, marcadores y notas se guardan en el dispositivo y se sincronizan cuando inicias sesión y estás en línea."
+      ],
+      ["¿Está disponible para iPhone y Android?", "Disponible para iPhone. Android llegará próximamente."]
+    ],
+    close: "Empieza a leer hoy, con calma.",
+    closeSub: "Lectura gratuita · Acceso sin conexión",
+    featuresLabel: "Funciones",
+    themesLabel: "Temas de lectura",
+    languageLabel: "Idioma",
+    contactLabel: "Contacto",
+    carousel: {
+      title: "Conoce la aplicación",
+      slides: ["Inicio", "Biblia", "Planes", "Estudio"],
+      language: "Pantallas en inglés",
+      descriptions: [
+        "Pantalla de inicio con versículo del día y progreso de lectura",
+        "Lector de la Biblia mostrando el inicio de Génesis",
+        "Planes de lectura y progreso",
+        "Versículos resaltados en la sección de estudio"
+      ]
+    }
+  },
   meta: {
     title: "Nascente — La Biblia para leer con calma",
     description:
@@ -144,7 +196,8 @@ const es: Dictionary = {
     privacy: {
       title: "Política de privacidad",
       updated: "Última actualización el 26 de diciembre de 2026",
-      intro: "Andradee Apps desarrolla Nascente. Puedes leer la Biblia sin conexión y sin crear una cuenta. Esta política explica qué datos se quedan en tu dispositivo y cuáles tratamos cuando te conectas.",
+      intro:
+        "Andradee Apps desarrolla Nascente. Puedes leer la Biblia sin conexión y sin crear una cuenta. Esta política explica qué datos se quedan en tu dispositivo y cuáles tratamos cuando te conectas.",
       sections: [
         {
           heading: "Lectura y sincronización",
@@ -342,16 +395,15 @@ const es: Dictionary = {
         },
         {
           heading: "Contacto",
-          body: [
-            "¿Dudas sobre la eliminación de tu cuenta o de tus datos? Escríbenos a support@nascente.app."
-          ]
+          body: ["¿Dudas sobre la eliminación de tu cuenta o de tus datos? Escríbenos a support@nascente.app."]
         }
       ]
     }
   },
   unsubscribe: {
     title: "Cancelar correos de investigación",
-    intro: "Confirma abajo para dejar de recibir los correos de investigación de Nascente. Seguirás recibiendo solo los correos esenciales de tu cuenta, como la confirmación y el restablecimiento de contraseña.",
+    intro:
+      "Confirma abajo para dejar de recibir los correos de investigación de Nascente. Seguirás recibiendo solo los correos esenciales de tu cuenta, como la confirmación y el restablecimiento de contraseña.",
     confirm: "No quiero recibir más",
     confirming: "Cancelando...",
     success: "¡Listo! Ya no recibirás correos de investigación de Nascente. Que Dios te bendiga.",

@@ -17,12 +17,13 @@ export async function generateMetadata({ params }: LayoutProps<"/[locale]">): Pr
   const { locale } = await params;
   if (!isLocale(locale)) return {};
   const dict = await getDictionary(locale);
+  const description = dict.landing.intro;
   return {
     title: dict.meta.title,
-    description: dict.meta.description,
+    description,
     openGraph: {
       title: dict.meta.title,
-      description: dict.meta.description,
+      description,
       type: "website",
       locale: OG_LOCALES[locale]
     }
